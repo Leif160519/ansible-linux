@@ -48,6 +48,12 @@ A:rsync 是一个用于在本地和远程文件系统之间同步文件和目录
 这个参数在某些情况下可能很有用，特别是当你只想复制特定文件系统上的数据时，或者当你不想复制可能包含大量数据的挂载点时。但请注意，这可能会导致数据不完整，特别是如果某些重要的数据存储在挂载点上时。因此，在使用此参数之前，请确保你了解它的影响。
 ```
 
+## 补充
+- 清理数据池
+```
+docker exec -it backuppc su -s /bin/sh/ backuppc -c "/usr/local/BackupPC/bin/BackupPC_serverMesg BackupPC_nightly run"
+```
+
 
 [1]: https://github.com/HanXHX/ansible-backuppc
 [2]: https://github.com/Leif160519/docker-script/tree/master/backuppc
